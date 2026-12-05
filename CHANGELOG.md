@@ -64,6 +64,7 @@ which that entry calls **Breaking**).
   default does not change.
 
 ### Changed
+- **`paper.md`'s affiliation** is now the National Cancer Center, Goyang, Republic of Korea.
 - **What a unique k-mer is said to show** (README, "Why not just count unique k-mers?";
   `paper.md`, "Statement of need"; the docstrings of `identifiability._verdict` and of
   `analyze`'s `primary_distinguishable`). They said that a class whose only unique sequence is

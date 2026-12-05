@@ -12,7 +12,7 @@ authors:
     orcid: 0009-0005-7227-323X
     affiliation: 1
 affiliations:
-  - name: Division of Endocrinology, Diabetes and Metabolism, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA, USA
+  - name: National Cancer Center, Goyang, Republic of Korea
     index: 1
 date: 9 September 2026
 bibliography: paper.bib
