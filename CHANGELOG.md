@@ -45,8 +45,26 @@ which that entry calls **Breaking**).
   `tests/test_d1_smn2.py` holds the READMEs' figures to the grade, and D1's protocol to its text
   as fixed before the run. The 3.0 gate is not graded again and the default does not change.
   Nothing in `src/` changes.
+- **G2, the gate for the abundance estimand against the index's FASTA** (`validation/gate_g2.py`,
+  `validation/README.md`, "Freezing the G2 comparison"; `tests/test_gate_g2.py`; competitor
+  expression and the seed offset in `validation/run_simulation.py` and `simulate_reads.py`). It
+  grades the abundance estimand's predicted SE, computed with the transcript FASTA of the index
+  Salmon uses (Ensembl 116 reference-chromosome records, 446,099) as the background and solved at
+  the simulated abundances, against Salmon's summed-TPM class ratio. Each library expresses the
+  49-gene panel and the 3,793 competitor records the prediction finds in that FASTA at the
+  common TPM; three conditions (equal TPM, class abundance 4:1 and 1:4), 30 libraries each, new
+  seeds. The plan (`validation/g2/g2-predictions.json`) was written and hashed before the run and
+  committed with its result. Nothing in `src/` changes.
+- **G2's result** (`validation/g2/README.md`; the plan, the three run summaries, the grade and
+  `SHA256SUMS` beside it). Run on 2026-11-27, the stored grade passes in all three conditions:
+  |bias| below the predicted SE for 6 of 6 primary and 41 of 41 control contrasts, SD below it
+  for 6 of 6 and for 39, 39 and 38 of 41, and no scored contrast at twice its SE. SMN2 and TSC1,
+  not estimable as abundance against the index, are reported only (SMN2's |bias| at 4:1 is 2.65
+  log2). The pass covers known abundances, uniform coverage, one depth and one index; the
+  default does not change.
 
 ### Changed
+- **`paper.md`'s affiliation** is now the National Cancer Center, Goyang, Republic of Korea.
 - **What a unique k-mer is said to show** (README, "Why not just count unique k-mers?";
   `paper.md`, "Statement of need"; the docstrings of `identifiability._verdict` and of
   `analyze`'s `primary_distinguishable`). They said that a class whose only unique sequence is
