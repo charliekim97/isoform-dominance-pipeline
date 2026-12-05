@@ -24,7 +24,7 @@ which that entry calls **Breaking**).
 > whose groups have the wrong shape (none, an empty one, one given as a string or an object,
 > an id that is not a non-empty string without white space).
 
-## [Unreleased]
+## [2.11.1] - 2026-12-04
 
 ### Added
 - **D1, fixed before its run** (`validation/README.md`, "What produced SMN2's failure (D1)";
